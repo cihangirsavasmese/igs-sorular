@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Birkaç soru. On dakikanı alır.">
+<meta name="description" content="Birkaç soru. On, on beş dakikanı alır.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Birkaç soru">
-<meta property="og:description" content="On dakikanı alır. Aklına geldiği gibi yaz.">
+<meta property="og:description" content="On, on beş dakikanı alır. Aklına geldiği gibi yaz.">
 <meta name="theme-color" content="#F5F5F7">
 <title>Birkaç soru</title>
 <style>
@@ -100,7 +100,7 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-c
   <div class="wrap">
     <span class="top-title">Birkaç soru</span>
     <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
-    <span class="count num" id="count">0 / 18</span>
+    <span class="count num" id="count">0 / 22</span>
     <a class="top-send" href="#gonder">Gönder</a>
   </div>
 </header>
@@ -112,7 +112,7 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-c
       <h1>Birkaç soru</h1>
       <p class="lede">Senin için bir şeyler hazırlıyorum ama önce işi senden dinlemem lazım. Aklına geldiği gibi yaz, düzgün cümle kurmana gerek yok.</p>
       <ul class="notes">
-        <li>On dakikanı alır. İlk beş soru en önemlisi.</li>
+        <li>On, on beş dakikanı alır. İlk beş soru en önemlisi.</li>
         <li>Bilmediğini ya da yazmak istemediğini boş geç.</li>
         <li>Yazdıkların internete yüklenmez, bu cihazda saklanır. Yarıda bırakıp sonra dönebilirsin.</li>
       </ul>
@@ -215,6 +215,20 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-c
       { id: 'yerli',
         q: 'Yerli markalarla çalışıyor musun? Hangileriyle aran iyi?',
         ex: 'Yangında Teknim\'le çalışıyorum. Kamerada yerli istenirse bir iki markadan alıyorum ama bayiliğim yok.' }
+    ] },
+    { title: 'Google\'da bulunmak', qs: [
+      { id: 'arama',
+        q: 'Biri Google\'a ne yazınca karşısına sen çık istersin? Hangi illere iş yaparsın?',
+        ex: '‘Ankara fiber altyapı firması’ ya da ‘zayıf akım taahhüt’ yazan beni bulsun. Ankara ve çevre illere giderim, büyük iş olursa her yere.' },
+      { id: 'harita',
+        q: 'Google Haritalar\'da işletme kaydın var mı? Senin için yorum yazacak memnun müşteri çıkar mı?',
+        ex: 'Kaydım yok galiba, hiç bakmadım. Rica etsem beş altı firma yorum yazar.' },
+      { id: 'rakip',
+        q: 'İhalelerde ve tekliflerde en çok hangi firmalarla karşılaşıyorsun?',
+        ex: 'Hep aynı iki üç firma çıkıyor, adlarını yazayım: … Biri fiyat kırıyor, öbürünün belgesi çok.' },
+      { id: 'ilksoru',
+        q: 'Seni arayan müşteri telefonda ilk ne soruyor?',
+        ex: 'Genelde satınalmacı arıyor. ‘Şu kadar noktalı data işi kaç günde biter, metresi ne kadar’ diye soruyor.' }
     ] },
     { title: 'Son birkaç şey', qs: [
       { id: 'site',
